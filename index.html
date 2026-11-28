@@ -25,15 +25,15 @@
       </a>
       <nav class="nav" id="nav">
         <a href="#recursos" data-i18n="nav.features">Recursos</a>
-        <a href="#requisitos" data-i18n="nav.requirements">Requisitos</a>
+        <a href="#plugins" data-i18n="pl.k">Plugins</a>
         <a href="#instalacao" data-i18n="nav.install">Instalação</a>
         <a href="#versoes" data-i18n="nav.versions">Versões</a>
         <a href="#faq" data-i18n="nav.faq">Perguntas</a>
         <a class="js-donate-nav" href="#apoie" hidden data-i18n="nav.donate">Apoie</a>
-        <a href="#produtos" data-i18n="nav.products">Produtos</a>
         <a href="#contato" data-i18n="nav.contact">Contato</a>
       </nav>
       <div class="topbar-actions">
+        <a class="btn btn-primary btn-sm topbar-dl" href="#download" data-i18n="nav.download">Baixar</a>
         <div class="lang" role="group" aria-label="Idioma">
           <button type="button" data-lang="pt" aria-pressed="true">PT</button>
           <button type="button" data-lang="es" aria-pressed="false">ES</button>
@@ -170,15 +170,14 @@
       <header class="section-head">
         <p class="kicker" data-i18n="pl.k">Plugins</p>
         <h2 data-i18n="pl.t">Uma IDE completa, que aprende os produtos da sua empresa</h2>
-        <p class="muted" data-i18n="pl.d">Sem nenhum plugin, o Silo IDE já trabalha como uma IDE tradicional: abre projetos Maven, Gradle, Spring Boot, Angular e WAR, conecta no banco, versiona com Git e sobe as aplicações no Tomcat da IDE. Quando um produto tem regras próprias, um plugin ensina a IDE a lidar com ele, e o que antes exigia um manual passa a ser um clique.</p>
+        <p class="muted" data-i18n="pl.d">Sem nenhum plugin, o Silo IDE já trabalha como uma IDE tradicional: abre projetos Maven, Gradle, Spring Boot, Angular e WAR, conecta no banco, versiona com Git e sobe as aplicações no Tomcat da IDE. Quando a sua equipe precisa de algo a mais, um plugin amplia a IDE sem mexer no programa.</p>
       </header>
       <div class="grid">
-        <div class="card"><h3 data-i18n="pl1.t">Configuração do ambiente</h3><p data-i18n="pl1.d">O plugin conhece a estrutura do produto: organiza os projetos, grava a conexão do banco nos arquivos certos e prepara o que cada módulo precisa para rodar.</p></div>
-        <div class="card"><h3 data-i18n="pl2.t">Publicação no servidor</h3><p data-i18n="pl2.d">Monta o servidor de aplicação do jeito que o produto espera, publica só os módulos escolhidos e recarrega o que mudou sem reiniciar tudo.</p></div>
-        <div class="card"><h3 data-i18n="pl3.t">Execução simples</h3><p data-i18n="pl3.d">Marque os projetos e dê Play: os serviços de apoio sobem junto quando o produto precisa, e o endereço de cada tela abre direto no navegador.</p></div>
+        <div class="card"><h3 data-i18n="pl1.t">Crie o seu plugin, sem programar</h3><p data-i18n="pl1.d">Um plugin pode ser só um arquivo plugin.json: agrupa projetos, define comandos, snippets e modelos de arquivo, e confere o ambiente.</p></div>
+        <div class="card"><h3 data-i18n="pl2.t">Loja da equipe</h3><p data-i18n="pl2.d">Instale plugins de uma loja oficial ou de uma loja privada da sua equipe, num repositório com acesso por token. Todo mundo fica com os mesmos plugins.</p></div>
+        <div class="card"><h3 data-i18n="pl3.t">Plugins assinados</h3><p data-i18n="pl3.d">Assine os seus plugins com a sua própria chave e aceite apenas os que a equipe confia. As atualizações chegam pela própria IDE.</p></div>
       </div>
-      <p class="muted" data-i18n="pl.f">Cada empresa pode ter os seus plugins, com textos e ajuda em português, espanhol e inglês. Eles são instalados pela Loja da equipe ou por arquivo, ligados e desligados em Plugins > Gerenciar plugins, e se atualizam pela própria IDE.</p>
-      <p class="muted" data-i18n="pl.s">Um plugin também pode ser só um arquivo plugin.json, sem programar: ele agrupa os projetos, confere e corrige o ambiente e grava a conexão do banco nos arquivos de configuração. Cada empresa pode montar a própria loja, privada, e assinar os seus plugins.</p>
+      <p class="muted" data-i18n="pl.f">Ligue e desligue cada plugin em Plugins > Gerenciar plugins, e atualize-os pela própria IDE.</p>
     </section>
 
     <section id="requisitos" class="section alt">
@@ -299,23 +298,6 @@
       </div>
     </section>
 
-
-    <section id="produtos" class="section wrap">
-      <header class="section-head">
-        <p class="kicker" data-i18n="pr.k">Produtos</p>
-        <h2 data-i18n="pr.t">Produtos da Silo Tecnologia</h2>
-      </header>
-      <div class="products">
-        <article class="product">
-          <img src="assets/marca.png?v=13" alt="" width="64" height="64">
-          <div>
-            <h3>Silo IDE</h3>
-            <p data-i18n="pr.ide">IDE leve para desenvolver em várias linguagens, com cliente de banco de dados, testes de API e servidores embarcados.</p>
-            <a class="product-link" href="#download" data-i18n="cta.download">Baixar para Windows</a>
-          </div>
-        </article>
-      </div>
-    </section>
 
     <section id="contato" class="section alt">
       <div class="wrap contact">
