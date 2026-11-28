@@ -133,7 +133,7 @@ O download é direto, na página inicial. Quem já tem o Silo IDE instalado rece
 - **Tela inteira pedida pela página** (vídeos) volta a funcionar.
 - **Uma janela só, com aviso:** ao abrir o Silo IDE quando ele já está aberto, aparece um aviso e a janela aberta vem para a frente.
 - **Bloco de Log recolhível:** não se fecha mais ao escolher o terminal (PowerShell, Git Bash...) com o mouse.
-- **Plugin Login CAS e Editor:** o provedor de login e a URL do CAS ficam em **Arquivo > Configurações > Aplicações** e só vão para os arquivos de configuração com o plugin ligado. A URL do CAS não se perde mais ao trocar de banco.
+- **Plugin de login e editor:** o provedor de login e a URL do servidor de login ficam em **Arquivo > Configurações > Aplicações** e só vão para os arquivos de configuração com o plugin ligado. A URL do CAS não se perde mais ao trocar de banco.
 
 ---
 
@@ -742,7 +742,7 @@ Quem já tem o Silo IDE instalado recebe as versões novas sozinho, ao abrir o p
 - Java, TypeScript, HTML, SQL e XML, com compilação ao salvar, completar código, navegar, refatorar e dobras.
 - Correções rápidas (**Ctrl+1**), organizar imports, formatar e dicas de parâmetros.
 - Templates Angular com sugestões de componentes, atributos, pipes e avisos de membros inexistentes.
-- Validação de XML e XVC ao salvar e boas práticas de desenvolvimento no código novo.
+- Validação de XML ao salvar e boas práticas de desenvolvimento no código novo.
 - Designer visual de telas e Task Outline, que alteram todos os arquivos da tela, com textos em todos os idiomas.
 
 **Banco de dados**
