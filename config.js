@@ -18,17 +18,17 @@ window.SILO_CONFIG = {
   //   fileId    ID do arquivo no Google Drive, como installerId abaixo
   //   available false = botão escondido; com available true e fileId vazio o botão aparece como "em breve"
   MAC: {
-    version: "4.2.3",
-    date: "2026-11-25",
+    version: "5.1.0",
+    date: "2026-11-28",
     size: "141 MB",
-    fileId: "1-X2O3Owz6cU18HaKqcGjpgt-X1bNeukj",
+    fileId: "1_alAzxU1U0h8sVKt09Xv0z8-xMLbC287",
     available: true
   },
   LINUX: {
-    version: "4.2.3",
-    date: "2026-11-25",
+    version: "5.0.0",
+    date: "2026-11-26",
     size: "145 MB",
-    fileId: "1PKTvk0VP1XS_IDA6xaLCkebnVb7tm88c",
+    fileId: "1rS4TB_WbmswcEbLD9US9lpr6ashLMOet",
     available: true
   },
   // Doações. Tudo opcional: a seção "Apoie" só aparece se houver chave Pix ou algum link.
