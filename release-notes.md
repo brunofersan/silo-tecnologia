@@ -1,6 +1,6 @@
 # Silo IDE: notas de versão
 
-**Versões disponíveis para download:** 4.2.3 no Windows 10 e 11 (64 bits); 4.2.3 no macOS 11 ou mais novo (chip Apple); 4.2.3 no Linux x64
+**Versões disponíveis para download:** 6.0.0 no Windows 10 e 11 (64 bits); 5.1.0 no macOS 11 ou mais novo (chip Apple); 6.0.0 no Linux x64
 
 | Arquivo | Uso |
 |---|---|
@@ -12,6 +12,15 @@
 O download é direto, na página inicial. Quem já tem o Silo IDE instalado recebe as versões novas sozinho, ao abrir o programa ou em **Ajuda > Procurar atualizações**.
 
 ---
+
+## 6.0.1
+
+**Ajustes no editor de estilo e no menu do projeto.** Chega pela atualização automática; não há instalador novo.
+
+- **Editor de estilo no projeto:** o Editor de estilo do front-end saiu do menu Arquivo e está no botão direito do projeto, para você não precisar procurar a pasta. Aparece quando o projeto tem front gerado.
+- **Janela com o visual do Silo:** o editor de estilo usa o tema e o ícone do Silo.
+- **Aba Outline:** o ícone volta a aparecer na barra lateral.
+- **Mensagens de status:** a IDE fala em "serviço" (no ar, parado), e não mais em Tomcat.
 
 ## 6.0.0
 
