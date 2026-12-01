@@ -25,10 +25,10 @@ window.SILO_CONFIG = {
     available: true
   },
   LINUX: {
-    version: "5.0.0",
-    date: "2026-11-26",
+    version: "6.0.0",
+    date: "2026-12-01",
     size: "145 MB",
-    fileId: "1rS4TB_WbmswcEbLD9US9lpr6ashLMOet",
+    fileId: "1s9C67xQtHYT0rHWGkcA2KPp3bgKyF3wQ",
     available: true
   },
   // Doações. Tudo opcional: a seção "Apoie" só aparece se houver chave Pix ou algum link.
@@ -42,12 +42,12 @@ window.SILO_CONFIG = {
   },
   VERSIONS: [
     {
-      version: "4.2.3",
-      date: "2026-11-25",
-      installerSize: "220 MB",
-      portableSize: "231 MB",
-      installerId: "1u79Eb0kEq6qxM5WrSD-9vnlZNa1KI17u",
-      portableId: "1zbNs8Sw299VD8ofciDN4E4Q4NGHQRFEG",
+      version: "6.0.0",
+      date: "2026-12-01",
+      installerSize: "258 MB",
+      portableSize: "265 MB",
+      installerId: "1xwp4z9P9-RYIQpb9jeXFR_xVyvhYxWB-",
+      portableId: "1DUUy7ohT4j6RqUL1aPhkLHvaZTGM-8cb",
       installer: true,
       portable: true
     }
