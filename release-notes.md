@@ -13,6 +13,14 @@ O download é direto, na página inicial. Quem já tem o Silo IDE instalado rece
 
 ---
 
+## 6.0.2
+
+**Correção no realce de código.** Chega pela atualização automática; não há instalador novo.
+
+- **Arquivos com texto longo:** a IDE não fecha mais com `StackOverflowError` ao abrir um arquivo com texto longo entre aspas ou crases, como o template inline de `app.component.ts` de um projeto Angular.
+
+---
+
 ## 6.0.1
 
 **Ajustes no editor de estilo e no menu do projeto.** Chega pela atualização automática; não há instalador novo.
