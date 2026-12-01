@@ -13,6 +13,20 @@ O download é direto, na página inicial. Quem já tem o Silo IDE instalado rece
 
 ---
 
+## 6.0.0
+
+**App sem código com front, editor de estilo e atualização do front.** Chega pela atualização automática; os instaladores no site continuam os da 4.2.3.
+
+- **App sem código com front:** Arquivo > Novo app sem código gera a API Spring Boot com CRUD REST e, se você escolher, um front Angular, React ou Vue. Tipos de campo novos: texto longo, e-mail, data e hora e lista de opções.
+- **Editor de estilo do front:** Arquivo > Editor de estilo do front-end muda o tema (cores, fonte, tamanho, arredondamento e espaçamento), a cor de cada botão, campo e tabela em cada estado (mouse sobre, foco e desabilitado) e a ordem dos campos na lista.
+- **Telas arrastando peças:** o formulário e a lista viram um canvas de 12 colunas. Arraste campos, textos, botões e a tabela e escolha o que cada botão faz.
+- **Ações dos botões:** limpar, fechar, salvar, abrir uma URL, mostrar uma mensagem, chamar a API do backend (a resposta aparece na tela), criar um registro e atualizar a lista.
+- **Atualizar front gerado:** regenera o front de um projeto antigo sem perder as suas edições. O que você mexeu fica como está, e a versão nova vai para um arquivo `.novo` ao lado.
+- **Iniciar com o front:** o botão Iniciar também instala as dependências do front na primeira vez e sobe o seu servidor; Parar encerra os dois. Se faltar o Node 18 ou mais novo, a IDE oferece instalar o Node 20 LTS.
+- **H2 no Iniciar:** a conexão H2 usa a própria URL e não mostra mais o aviso de host ou usuário vazios.
+
+---
+
 ## 5.1.0
 
 **Projetos movidos e apagados, seleção que fica e tela de abertura nova.** Chega pela atualização automática; os instaladores no site continuam os da 4.2.3.
