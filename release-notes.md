@@ -13,6 +13,15 @@ O download é direto, na página inicial. Quem já tem o Silo IDE instalado rece
 
 ---
 
+## 6.0.3
+
+**Front-end gerado funciona.** Chega pela atualização automática; não há instalador novo.
+
+- **Telas do front:** o front-end gerado chama a API no endereço certo, com o contexto do app. Antes, as listas e os formulários davam 404.
+- **Abrir no navegador:** um projeto com front-end abre o servidor do front, e não a raiz do backend, que não tem página.
+
+---
+
 ## 6.0.2
 
 **Correção no realce de código.** Chega pela atualização automática; não há instalador novo.
